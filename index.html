@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duygu Buket Bıyık</title>
+<meta name="claude:search" content="Personal portfolio website of Duygu Buket Bıyık, a bioinformatics researcher. Shows research, GitHub projects, skills, education, contact, and a separate tab with a stack of recently read books details in Turkish and English. The opening picture spells the name as fifteen colourful amino acid tiles that can be tapped. Also: CV site, academic homepage.">
+<meta name="description" content="Duygu Buket Bıyık: biyoinformatik, varyant analizi ve makine öğrenmesi. Bioinformatics, variant analysis and machine learning.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0f1e);--ink:light-dark(#241026,#fbeef6);--soft:light-dark(#66506a,#cdb6cf);--line:light-dark(#e6d9e6,#46304a);--pink:#f9a9cb;--red:#f4604c;--sun:#ffbd3a;--leaf:#4fb981;--lilac:#bda4f7;--blue:#86abff;--lime:#d7e667;--dark:#241026}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:clamp(23px,2.6vw,30px)}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid var(--ink);border-radius:99px;font:600 16px Figtree,system-ui,sans-serif;color:var(--ink);background:none;text-decoration:none;cursor:pointer}
+.btn.full{background:var(--ink);color:var(--bg)}
+:root[data-l=en] .tr,:root:not([data-l=en]) .en{display:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{display:flex;align-items:center;gap:4px 22px;padding:10px max(5vw,16px);position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav b{font:800 20px Gabarito,sans-serif;margin-right:auto}.nav b a{text-decoration:none}
+.nav nav{display:flex;gap:22px}.nav nav a{text-decoration:none;padding:10px 0;font-weight:500}.nav nav a:hover{text-decoration:underline}
+#lang{min-height:44px;padding:0 16px}
+@media(max-width:800px){.nav nav{display:none}}
+</style>
+<header class="nav">
+  <b><a href="#top">Duygu Buket Bıyık</a></b>
+  <nav>
+    <a href="#research"><span class="tr">Araştırma</span><span class="en" lang="en">Research</span></a>
+    <a href="#projects"><span class="tr">Projeler</span><span class="en" lang="en">Projects</span></a>
+    <a href="#about"><span class="tr">Hakkımda</span><span class="en" lang="en">About</span></a>
+    <a href="#contact"><span class="tr">İletişim</span><span class="en" lang="en">Contact</span></a>
+    <a href="#books"><span class="tr">Kitaplar</span><span class="en" lang="en">Books</span></a>
+  </nav>
+  <button class="btn" id="lang" type="button"><span class="tr" lang="en">English</span><span class="en" lang="tr">Türkçe</span></button>
+</header>
+
+<style>
+.hero{display:grid}
+.say{padding:clamp(28px,5vw,72px) max(5vw,16px);display:grid;gap:20px;align-content:center}
+.say h1{font-size:clamp(38px,4.6vw,52px)}.say p{font-size:18px}.acts{display:flex;flex-wrap:wrap;gap:10px}
+#pep{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+#pep button{aspect-ratio:1;border:0;padding:0;color:var(--dark);cursor:pointer;display:grid;place-content:center;text-align:center;font:800 clamp(34px,10vw,84px)/.95 Gabarito,sans-serif;transition:border-radius .25s}
+#pep small{display:block;font:600 clamp(13px,1.3vw,16px)/1.4 Figtree,sans-serif}
+#pep button:hover{border-radius:28%}#pep button[aria-pressed=true]{border-radius:50%}
+#pep button:focus-visible{outline-color:var(--dark);outline-offset:-6px}
+#info{background:var(--dark);color:#fff;padding:16px max(5vw,16px);min-height:84px;max-width:none;display:grid;align-content:center}
+@media(min-width:900px){.hero{grid-template-columns:1fr 1fr}#pep button{font-size:clamp(40px,5.6vw,92px)}#info{padding-inline:24px}}
+</style>
+<main id="top">
+<section class="hero">
+  <div class="say">
+    <h1>Duygu Buket Bıyık</h1>
+    <p><span class="tr">Biyoinformatik araştırmacısıyım. Genetik varyantların ne anlama geldiğini, bilgisayar mühendisliği ile moleküler biyolojiyi bir araya getirerek araştırıyorum.</span><span class="en" lang="en">I am a bioinformatics researcher. I combine computer engineering and molecular biology to work out what genetic variants mean.</span></p>
+    <div class="acts">
+      <a class="btn full" href="#research"><span class="tr">Çalışmalarım</span><span class="en" lang="en">My work</span></a>
+      <a class="btn" href="https://github.com/duygubuket">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/duygu-buket-biyik-842801172/">LinkedIn</a>
+    </div>
+  </div>
+  <div>
+    <div id="pep"></div>
+    <p id="info" aria-live="polite"></p>
+  </div>
+</section>
+
+<style>
+.work{display:grid;gap:clamp(24px,4vw,56px);padding-block:clamp(28px,4vw,48px);border-top:2px solid var(--ink);align-items:center}
+.work>div:first-child{display:grid;gap:14px;justify-items:start}
+#research h2{margin-bottom:clamp(24px,4vw,44px)}
+.state{font-weight:600;color:var(--soft)}
+.fig{border-radius:24px;padding:clamp(20px,3vw,34px);color:var(--dark);display:grid;gap:14px}
+.fig p{font-weight:500}.big{font:800 clamp(64px,9vw,112px)/.85 Gabarito,sans-serif}
+.dots{display:grid;grid-template-columns:repeat(9,1fr);gap:8px}.dots i{aspect-ratio:1;border-radius:50%;background:var(--dark)}
+.row{display:grid;gap:4px}.row span{display:flex;justify-content:space-between;gap:12px;font-weight:600}
+.track{height:30px;background:#ffffff80;border-radius:8px;position:relative;overflow:hidden}.track i{position:absolute;inset-block:0;background:var(--dark);border-radius:8px}
+@media(min-width:820px){.work{grid-template-columns:1.1fr .9fr}}
+</style>
+<section class="band" id="research"><div class="in">
+  <h2><span class="tr">Araştırmalarım</span><span class="en" lang="en">Research</span></h2>
+
+  <article class="work">
+    <div>
+      <h3><span class="tr">Bir varyant proteini bozuyor mu, yoksa fazla mı çalıştırıyor?</span><span class="en" lang="en">Does a variant break a protein, or push it too far?</span></h3>
+      <p><span class="tr">İşlev kazandıran (GoF) ve işlev kaybettiren (LoF) mutasyonları ayıran hesaplamalı yöntemlerin sistematik derlemesi. Veriler, çalışma seçim kaydı ve şekilleri üreten kod açık.</span><span class="en" lang="en">A systematic review of computational methods that tell gain-of-function from loss-of-function mutations. The data, study-selection record and figure code are open.</span></p>
+      <p class="state"><span class="tr">A. Çakmak ile birlikte. Briefings in Bioinformatics dergisine gönderildi.</span><span class="en" lang="en">With A. Çakmak. Submitted to Briefings in Bioinformatics.</span></p>
+      <a class="btn" href="https://github.com/duygubuket/gof-lof-survey">gof-lof-survey</a>
+    </div>
+    <div class="fig" style="background:var(--pink)">
+      <div class="big">27</div>
+      <p><span class="tr">çalışma derlemeye dahil edildi</span><span class="en" lang="en">studies included in the review</span></p>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+    </div>
+  </article>
+
+  <article class="work">
+    <div>
+      <h3><span class="tr">FASTQ mı, BAM mı: birleştirme noktası önemli mi?</span><span class="en" lang="en">FASTQ or BAM: does the merge point matter?</span></h3>
+      <p><span class="tr">HG001/NA12878 ekzom ve genom verisiyle kontrollü bir karşılaştırma. Sonuç: farkı yaratan birleştirme aşaması değil, kütüphane etiketinin (LB) korunup korunmadığı. Varyant çağırma doğruluğu her iki veri türünde de etkilenmiyor.</span><span class="en" lang="en">A controlled comparison on HG001/NA12878 exome and genome data. The merge stage makes no difference; keeping the library tag (LB) does. Variant-calling accuracy is unaffected in both data types.</span></p>
+      <a class="btn" href="https://github.com/duygubuket/fastq-vs-bam-merging">fastq-vs-bam-merging</a>
+    </div>
+    <div class="fig" style="background:var(--sun)">
+      <p><span class="tr">FASTQ birleştirmede duplikasyon oranındaki göreli artış</span><span class="en" lang="en">Relative rise in duplicate rate with FASTQ merging</span></p>
+      <div class="row"><span><b><span class="tr">İki ayrı kütüphane</span><span class="en" lang="en">Two libraries</span></b><b>%29–37</b></span><div class="track"><i style="left:0;width:74%"></i></div></div>
+      <div class="row"><span><b><span class="tr">Aynı kütüphane, iki şerit</span><span class="en" lang="en">One library, two lanes</span></b><b>%0</b></span><div class="track"></div></div>
+      <p style="font-size:14px"><span class="tr">Çubuk ölçeği 0–50. Üst değer çizildi.</span><span class="en" lang="en">Bar scale 0–50. Upper value drawn.</span></p>
+    </div>
+  </article>
+
+  <article class="work">
+    <div>
+      <h3><span class="tr">TEKNOFEST 2026 varyant patojenite yarışması</span><span class="en" lang="en">TEKNOFEST 2026 variant pathogenicity challenge</span></h3>
+      <p><span class="tr">Sağlıkta Yapay Zekâ yarışmasının üniversite düzeyi görevi için puanlama sistemi, veri açıklaması ve anonim takım teslimleri. Yarışma, klinikteki gibi hastalık yapan varyantların azınlıkta olduğu bir test kurdu.</span><span class="en" lang="en">Scoring system, data description and anonymised team submissions for the university-level task of the AI in Health competition. The test sets mirrored diagnostic practice, where disease-causing variants are the minority.</span></p>
+      <p class="state"><span class="tr">M. A. Ergün ve M. Baysan ile makale hazırlanıyor: “Thresholds, Not Algorithms”.</span><span class="en" lang="en">Paper in preparation with M. A. Ergün and M. Baysan: “Thresholds, Not Algorithms”.</span></p>
+      <a class="btn" href="https://github.com/duygubuket/teknofest_2026">teknofest_2026</a>
+    </div>
+    <div class="fig" style="background:var(--lilac)">
+      <p><span class="tr">Patojenik varyantların payı, panellere göre aralık</span><span class="en" lang="en">Share of pathogenic variants, range across panels</span></p>
+      <div class="row"><span><b><span class="tr">Eğitim verisi</span><span class="en" lang="en">Training sets</span></b><b>%69–83</b></span><div class="track"><i style="left:69%;width:14%"></i></div></div>
+      <div class="row"><span><b><span class="tr">Kör test verisi</span><span class="en" lang="en">Blind test sets</span></b><b>%12–25</b></span><div class="track"><i style="left:12%;width:13%"></i></div></div>
+      <p style="font-size:14px"><span class="tr">Ölçek %0–100.</span><span class="en" lang="en">Scale 0–100%.</span></p>
+    </div>
+  </article>
+</div></section>
+
+<style>
+#projects{background:var(--lime);color:var(--dark)}#projects h2{margin-bottom:28px}
+#list{display:grid;gap:0 48px}
+#list a{display:grid;gap:6px;padding:24px 0;border-top:2px solid var(--dark);text-decoration:none;align-content:start}
+#list a:hover h3{text-decoration:underline;text-decoration-thickness:3px}#list small{font-size:15px;font-weight:600}
+@media(min-width:760px){#list{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="projects"><div class="in">
+  <h2><span class="tr">Diğer projeler</span><span class="en" lang="en">Other projects</span></h2>
+  <div id="list"></div>
+</div></section>
+
+<style>
+.about{display:grid;gap:clamp(32px,5vw,72px)}.about>div{display:grid;gap:20px;align-content:start}
+dl{margin:0;display:grid;gap:18px}dt{font-weight:600;color:var(--soft)}dd{margin:2px 0 0;font:600 clamp(19px,2vw,23px)/1.4 Gabarito,sans-serif}
+.edu{list-style:none;margin:0;padding:0;display:grid;gap:18px}.edu b{display:block;font:600 21px/1.3 Gabarito,sans-serif}
+@media(min-width:820px){.about{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band" id="about"><div class="in about">
+  <div>
+    <h2><span class="tr">Hakkımda</span><span class="en" lang="en">About me</span></h2>
+    <p><span class="tr">Bilgisayar mühendisliği ile moleküler biyoloji alanlarında çift anadal yaptım. Biyoinformatik, makine öğrenmesi ve veri mühendisliğinde hem akademik hem pratik deneyimim var. En çok genomik ve sağlık alanında bilimsel keşfi hızlandıran araçlar geliştirmeyi seviyorum.</span><span class="en" lang="en">I hold a double major in computer engineering and molecular biology, with academic and practical experience in bioinformatics, machine learning and data engineering. What I enjoy most is building tools that speed up discovery in genomics and healthcare.</span></p>
+    <h3><span class="tr">Eğitim</span><span class="en" lang="en">Education</span></h3>
+    <ul class="edu">
+      <li><b><span class="tr">İstanbul Teknik Üniversitesi</span><span class="en" lang="en">Istanbul Technical University</span></b><span class="tr">Yüksek lisans, Bilgi ve Haberleşme Mühendisliği</span><span class="en" lang="en">M.S., Information and Communication Engineering</span></li>
+      <li><b><span class="tr">Sabancı Üniversitesi</span><span class="en" lang="en">Sabancı University</span></b><span class="tr">Çift anadal lisans, Bilgisayar Bilimi ve Mühendisliği ile Moleküler Biyoloji, Genetik ve Biyomühendislik</span><span class="en" lang="en">Double B.S., Computer Science and Engineering with Molecular Biology, Genetics and Bioengineering</span></li>
+    </ul>
+    <p><span class="tr">İş dışında çok okurum. <a href="#books">Son okuduğum kitaplar</a></span><span class="en" lang="en">Outside work I read a lot. <a href="#books">See my recent books</a></span></p>
+  </div>
+  <div>
+    <h2><span class="tr">İlgi alanları ve beceriler</span><span class="en" lang="en">Interests and skills</span></h2>
+    <dl>
+      <div><dt><span class="tr">İlgi alanları</span><span class="en" lang="en">Interests</span></dt><dd><span class="tr">Varyant yorumlama, genomik, hesaplamalı biyoloji, sağlıkta makine öğrenmesi</span><span class="en" lang="en">Variant interpretation, genomics, computational biology, machine learning in healthcare</span></dd></div>
+      <div><dt><span class="tr">Biyoinformatik</span><span class="en" lang="en">Bioinformatics</span></dt><dd><span class="tr">Varyant analizi, dizi hizalama, filogenetik ağaçlar, ClinVar, gnomAD, Ensembl VEP, BLAST, MEGA, SIFT</span><span class="en" lang="en">Variant analysis, sequence alignment, phylogenetic trees, ClinVar, gnomAD, Ensembl VEP, BLAST, MEGA, SIFT</span></dd></div>
+      <div><dt><span class="tr">Diller</span><span class="en" lang="en">Languages</span></dt><dd>Python, R, C/C++, SQL, JavaScript, HTML/CSS</dd></div>
+      <div><dt><span class="tr">Web ve mobil</span><span class="en" lang="en">Web and mobile</span></dt><dd>Django, Flask, FastAPI, Node.js, React, Flutter, Bootstrap</dd></div>
+    </dl>
+  </div>
+</div></section>
+
+<style>
+main:not(.shelf) #books,main.shelf>section:not(#books):not(#contact){display:none}
+.nav nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
+#books{background:var(--pink);color:var(--dark)}#books .in{display:grid;gap:clamp(28px,5vw,72px)}
+#books .in>div{display:grid;gap:18px;align-content:start}
+#stack{list-style:none;margin:0;padding:0;border-bottom:10px solid var(--dark)}
+#stack li{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px;padding:9px 18px;border-radius:4px;box-shadow:inset 0 -5px #00000024,inset 7px 0 #ffffff38}
+#stack b{font:800 19px/1.25 Gabarito,sans-serif}#stack span{font-size:15px;font-weight:500}
+@media(min-width:900px){#books .in{grid-template-columns:.7fr 1.3fr}#books .in>div{position:sticky;top:110px;align-self:start}}
+</style>
+<section class="band" id="books"><div class="in">
+  <div>
+    <h2><span class="tr">Son aylarda okuduklarım</span><span class="en" lang="en">What I have been reading</span></h2>
+    <p><span class="tr">Son birkaç ayda okuduğum 19 kitap, rafımda durdukları sırayla.</span><span class="en" lang="en">Nineteen books from the past few months, in the order they sit on my shelf. I read them in Turkish, so the titles are the Turkish ones.</span></p>
+    <a class="btn" style="justify-self:start;border-color:var(--dark);color:var(--dark)" href="#top"><span class="tr">Ana sayfaya dön</span><span class="en" lang="en">Back to home</span></a>
+  </div>
+  <ul id="stack" lang="tr"></ul>
+</div></section>
+
+<style>
+#contact{background:var(--red);color:var(--dark)}#contact .in{display:grid;gap:22px;justify-items:start}
+#contact .mail{font:800 clamp(22px,4.6vw,48px)/1.1 Gabarito,sans-serif;overflow-wrap:anywhere}
+#contact .btn{border-color:var(--dark);color:var(--dark)}#contact .full{background:var(--dark);color:#fff}
+#contact :focus-visible{outline-color:var(--dark)}
+</style>
+<section class="band" id="contact"><div class="in">
+  <h2><span class="tr">Birlikte çalışalım</span><span class="en" lang="en">Let’s work together</span></h2>
+  <a class="mail" href="mailto:duygubuketbiyik@gmail.com">duygubuketbiyik@gmail.com</a>
+  <div class="acts">
+    <button class="btn full" id="copy" type="button"><span class="tr">Adresi kopyala</span><span class="en" lang="en">Copy address</span></button>
+    <a class="btn" href="https://github.com/duygubuket">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/duygu-buket-biyik-842801172/">LinkedIn</a>
+  </div>
+  <p>İstanbul</p>
+</div></section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i),root=document.documentElement;
+const two=(t,e)=>`<span class="tr">${t}</span><span class="en" lang="en">${e}</span>`;
+const aa={
+D:['Asp','var(--red)','Aspartik asit','Aspartic acid','asidik, eksi yüklü','acidic, negatively charged'],
+U:['Sec','var(--leaf)','Selenosistein','Selenocysteine','selenyum taşıyan 21. amino asit','the 21st amino acid, carrying selenium'],
+Y:['Tyr','var(--sun)','Tirozin','Tyrosine','aromatik halkalı','has an aromatic ring'],
+G:['Gly','var(--pink)','Glisin','Glycine','en küçük amino asit','the smallest amino acid'],
+B:['Asx','linear-gradient(135deg,var(--red) 50%,var(--lilac) 50%)','Aspartik asit veya asparajin','Aspartic acid or asparagine','ikisi ayırt edilemediğinde kullanılan kod','the code used when the two cannot be told apart'],
+K:['Lys','var(--blue)','Lizin','Lysine','bazik, artı yüklü','basic, positively charged'],
+E:['Glu','var(--red)','Glutamik asit','Glutamic acid','asidik, eksi yüklü','acidic, negatively charged'],
+T:['Thr','var(--lilac)','Treonin','Threonine','polar, yüksüz','polar, uncharged'],
+I:['Ile','var(--lime)','İzolösin','Isoleucine','suyu sevmeyen, dallı yapılı','water-avoiding, with a branched chain']};
+$('pep').innerHTML=[...'DUYGUBUKETBIYIK'].map(c=>`<button type="button" data-c="${c}" aria-pressed="false" aria-label="${c}, ${aa[c][0]}" style="background:${aa[c][1]}"><span>${c}<small>${aa[c][0]}</small></span></button>`).join('');
+$('info').innerHTML=two('Adımın 15 harfinin her biri bir amino asit kodu. Birine dokun.','Every one of the 15 letters in my name is an amino acid code. Tap one.');
+$('pep').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  for(const x of $('pep').children)x.setAttribute('aria-pressed',x===b);
+  const a=aa[b.dataset.c];$('info').innerHTML=two(`<b>${b.dataset.c}: ${a[2]}</b><br>${a[4]}`,`<b>${b.dataset.c}: ${a[3]}</b><br>${a[5]}`)};
+$('dots').innerHTML='<i></i>'.repeat(27);
+$('list').innerHTML=[
+['Studying-VUS-Variants','Sjögren-Larsson sendromunda belirsiz varyantlar','Uncertain variants in Sjögren-Larsson syndrome','ALDH3A2 genindeki klinik önemi belirsiz varyantları filogenetik ağaçlar, dizi hizalama ve SIFT skorlarıyla değerlendirdim.','Assessed variants of uncertain significance in ALDH3A2 using phylogenetic trees, sequence alignment and SIFT scores.','Python, MEGA11'],
+['Alzheimer-s-Disease-Prediction-and-Risk-Assessment','Alzheimer tahmini ve risk analizi','Alzheimer’s prediction and risk assessment','436 gözlemlik klinik veride üç modeli karşılaştırdım. En iyi sonucu %89,8 doğrulukla rastgele orman verdi.','Compared three models on 436 clinical observations. Random forest did best, at 89.8% accuracy.','R'],
+['Autoencoder-and-Neural-Network-Design','Otokodlayıcı ve sinir ağı tasarımı','Autoencoder and neural network design','Fashion-MNIST üzerinde görüntü yeniden oluşturan bir otokodlayıcı ve %90,07 test doğruluğuna ulaşan bir sınıflandırıcı.','An autoencoder that reconstructs Fashion-MNIST images, and a classifier that reaches 90.07% test accuracy.','Python, PyTorch'],
+['PCA-and-LDA-Dimensionality-Reduction','PCA ve LDA, sıfırdan','PCA and LDA from scratch','Boyut indirgeme yöntemlerini sıfırdan yazdım, LDA ile QDA karar sınırlarını karşılaştırdım.','Wrote the dimensionality reduction methods from scratch and compared LDA and QDA decision boundaries.','Jupyter Notebook']
+].map(p=>`<a href="https://github.com/duygubuket/${p[0]}"><h3>${two(p[1],p[2])}</h3><p>${two(p[3],p[4])}</p><small>${p[5]}</small></a>`).join('');
+// Kitap eklemek için: ['Yazar','Kitap adı','renk']
+const books=[
+['Feriba Vefi','Uçup Giden Bir Kuş','blue'],['Annie Ernaux','Bir Kadın','sun'],['Zülfü Livaneli','Kervankıran','dark'],['Amin Maalouf','Doğu’nun Limanları','blue'],
+['Kim Young-ha','Bir Katilin Güncesi','lilac'],['Ana Paula Maia','Sığırlar ve İnsanlar','leaf'],['Han Kang','Vejetaryen','dark'],['Itamar Vieira Junior','Eğri Saban','lime'],
+['John Williams','Stoner','dark'],['Émile Ajar','Onca Yoksulluk Varken','red'],['Claire Lynch','Aile İçi Bir Mesele','blue'],['Horace McCoy','Atları da Vururlar','sun'],
+['Cheong Ye','Portakal ve Ekmek Bıçağı','dark'],['William March','Kötü Tohum','red'],['Maggie O’Farrell','Cehennem Sıcakları İçin Talimatlar','sun'],['Kazuo Ishiguro','Klara ile Güneş','dark'],
+['Shahrnush Parsipur','Erkeksiz Kadınlar','lime'],['Rene Karabash','Geriye Kalan Kadın','lilac'],['Laila Lalami','Rüya Oteli','dark']];
+$('stack').innerHTML=books.map(([w,t,c],i)=>`<li style="background:var(--${c});color:${c==='dark'?'#fff':'var(--dark)'};margin-left:${[2,5,0,3,1,6][i%6]}%;margin-right:${[4,0,3,6,1][i%5]}%"><b>${t}</b><span>${w}</span></li>`).join('');
+const set=l=>{root.dataset.l=l;root.lang=l;for(const b of document.querySelectorAll('.row b:last-child')){const n=b.textContent.replace('%','');b.textContent=l==='en'?n+'%':'%'+n}try{localStorage.setItem('lang',l)}catch{}};
+let l='tr';try{l=localStorage.getItem('lang')==='en'?'en':'tr'}catch{}
+set(l);$('lang').onclick=()=>set(root.dataset.l==='en'?'tr':'en');
+// Kitaplar ayri bir sekme: adres #books iken yalnizca o gorunur
+const view=()=>{const h=location.hash.slice(1),on=h==='books';$('top').classList.toggle('shelf',on);
+  const n=document.querySelector('.nav a[href="#books"]');on?n.setAttribute('aria-current','page'):n.removeAttribute('aria-current');
+  if(on||h==='top')scrollTo({top:0,behavior:'instant'});else if(h)$(h)?.scrollIntoView()};
+addEventListener('hashchange',view);view();
+$('copy').onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText('duygubuketbiyik@gmail.com')}catch{ok=false}
+  $('copy').innerHTML=ok?two('Kopyalandı','Copied'):two('Kopyalanamadı, adresi seç','Could not copy, select the address')};
+}
+</script>
+</body>
+</html>
